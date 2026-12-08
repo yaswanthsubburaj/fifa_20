@@ -15,13 +15,9 @@ The objective is to discover groups of players with similar attribute profiles a
 - **Observations:** Each row represents a football player.
 - **Features:** Player demographics, physical attributes, wages, playing positions, and football skill ratings.
 
-The notebook expects `players_20.csv` to be in the same directory as the notebook. If it is stored elsewhere, update the file path in the data-loading cell.
-
 ```python
 data = pd.read_csv("players_20.csv")
 ```
-
-> The dataset is not included in this repository. Add the dataset separately and ensure that its use and redistribution comply with its original source's terms.
 
 ## Project Workflow
 
@@ -120,7 +116,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-7. Open `PRCP-1004-Fifa20(4).ipynb` and run the cells.
+7. Open `Fifa20(4).ipynb` and run the cells.
 
 ## Technologies and Libraries
 
